@@ -28,9 +28,9 @@
 <img src="./images/one btn bosses logo.png" class="hero-logo" alt="" style="margin-top: -150px; width: 800px;">
 
   <div class="project-info" style="margin-top: -30px;">
-  <p><strong>Rol:</strong> Product Manager / Game Designer / Sound</p>
-  <p><strong>Tiempo de desarrollo:</strong> 4-5 meses</p>
-  <p><strong>Equipo:</strong> 3 personas</p>
+  <p><strong>Rol:</strong> Programming / Sound</p>
+  <p><strong>Tiempo de desarrollo:</strong> 1-2 meses</p>
+  <p><strong>Equipo:</strong> 2 personas</p>
   <p><strong>Motor:</strong> Unity</p>
   <p><strong>Plataforma:</strong> PC (Windows)</p>
 </div>
@@ -62,14 +62,19 @@
     Descripción
   </h2>
 <p>
-  MON es un juego RPG de combate por turnos en 3D con una estética minimalista inspirada en el origami,
-  donde el personaje evoluciona visualmente a medida que recupera su color.
+  Adaptación del juego One Button Bosses, centrada en la recreación de sus primeros 
+  dos niveles manteniendo la esencia de su diseño original.
 </p>
 
 <p>
-  Cada mejora se refleja directamente en su cuerpo de papel: distintas partes del personaje
-  se colorean según la estadística que se potencia, integrando la progresión con la identidad visual
-  del juego y reforzando el vínculo entre mecánicas y narrativa.
+  El proyecto pone el foco en la precisión, el timing y la lectura de patrones, ofreciendo 
+  una experiencia minimalista donde una única acción del jugador define el resultado de 
+  cada enfrentamiento.
+</p>
+
+<p>
+  Como agregado, se incorporó un sistema de autenticación que permite registrar usuarios 
+  y persistir su información en una base de datos.
 </p>
 </div>
 
@@ -79,19 +84,18 @@
     Gameplay
   </h2>
 <p>
-  El juego se basa en un sistema de combate táctico por turnos con cinco estadísticas principales,
-  cada una representada por un color: vida (azul), poder (rojo), velocidad (verde),
-  energía (amarillo) y resistencia (violeta).
+  El juego se basa en una única mecánica de interacción: presionar un botón en el 
+  momento exacto para ejecutar acciones como esquivar o activar el turbo.
 </p>
 
 <p>
-  El jugador debe tomar decisiones estratégicas simples de entender pero difíciles de dominar,
-  gestionando recursos y eligiendo entre distintas opciones de progresión entre niveles.
-</p>
+  Cada nivel presenta un jefe con patrones de ataque definidos que el jugador debe 
+  aprender y anticipar. La progresión se da a través del reconocimiento de estos 
+  patrones y la mejora en los tiempos de respuesta.
 
 <p>
-  Estas decisiones incluyen mejoras de habilidades y el uso de una tienda dinámica,
-  permitiendo adaptar el estilo de juego en cada partida según las elecciones realizadas.
+  Los dos niveles implementados introducen nuevas variaciones en los 
+  ataques, aumentando la dificultad y exigiendo mayor precisión.
 </p>
   </div>
 
@@ -136,33 +140,34 @@
 
  <h3>
   <img src="icons/progreso.png" class="icon">
-  Color como progresión
+  Fidelidad al Diseño Original
 </h3>
   <p>
-    El color no solo cumple un rol estético, sino también mecánico y narrativo.
-    Representa el progreso del jugador y permite identificar rápidamente habilidades
-    tanto propias como de los enemigos.
+    Se buscó replicar las mecánicas y sensaciones del juego original en sus primeros 
+    niveles, respetando su lógica de interacción, ritmo y dificultad.
   </p>
 </div>
 
 <div class="design-block">
   <h3> 
     <img src="icons/combate.png" class="icon">
-    Combate Táctico Accesible 
+    Mecánica de Un Solo Input
   </h3>
   <p>
-    Se diseñó un sistema de decisiones simples de entender pero con profundidad estratégica,
-    permitiendo que el jugador aprenda rápido pero mejore con la experiencia.
+    El uso de un único botón concentra toda la complejidad en el timing y la lectura 
+    del jugador, reduciendo la barrera de entrada pero manteniendo un alto nivel de 
+    desafío.
   </p>
 </div>
 
 <div class="design-block">
   <h3>
     <img src="icons/recursos.png" class="icon"> 
-    Gestión de Recursos</h3>
+    Sistema de Autenticación y Persistencia</h3>
   <p>
-    La energía limita la cantidad de acciones por turno, obligando al jugador a priorizar
-    y planificar cada movimiento.
+    Se integró Firebase para permitir el registro e inicio de sesión de usuarios. 
+    Las cuentas creadas se almacenan en la base de datos, agregando una capa de 
+    persistencia al proyecto y habilitando futuras extensiones.
   </p>
 </div>
 
@@ -177,10 +182,10 @@
     Aprendizajes
   </h2>
 <ul>
-  <li>Diseño de sistemas de combate por turnos</li>
-  <li>Implementación de mecánicas basadas en recursos</li>
-  <li>Relación entre feedback visual y gameplay</li>
-  <li>Trabajo en equipo con roles distribuidos</li>
+  <li>Análisis y recreación de un videojuego ya existente</li>
+  <li>Implementación de principios SOLID</li>
+  <li>Integración de sistemas de autenticación (registro e inicio de sesión) con Firebase</li>
+  <li>Trabajo con 1 compañero mediante división de tareas y toma de decisiones en conjunto</li>
 </ul>
   </div>
 

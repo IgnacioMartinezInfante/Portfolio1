@@ -62,14 +62,19 @@
     Descripción
   </h2>
 <p>
-  MON es un juego RPG de combate por turnos en 3D con una estética minimalista inspirada en el origami,
-  donde el personaje evoluciona visualmente a medida que recupera su color.
+  Simulador de control de tráfico aéreo en tiempo real donde el jugador debe coordinar 
+  llegadas y salidas de aviones de forma precisa y eficiente.
 </p>
 
 <p>
-  Cada mejora se refleja directamente en su cuerpo de papel: distintas partes del personaje
-  se colorean según la estadística que se potencia, integrando la progresión con la identidad visual
-  del juego y reforzando el vínculo entre mecánicas y narrativa.
+  A través de un sistema visual basado en tarjetas y señales lumínicas, cada decisión 
+  impacta directamente en el flujo del aeropuerto, generando una experiencia dinámica 
+  que combina organización, reflejos y planificación.
+</p>
+
+<p>
+  El simulador pone foco en la claridad de la información y en la toma de decisiones bajo 
+  presión, integrando mecánicas simples con una dificultad progresiva.
 </p>
 </div>
 
@@ -79,19 +84,25 @@
     Gameplay
   </h2>
 <p>
-  El juego se basa en un sistema de combate táctico por turnos con cinco estadísticas principales,
-  cada una representada por un color: vida (azul), poder (rojo), velocidad (verde),
-  energía (amarillo) y resistencia (violeta).
+  El simulador se basa en la gestión simultánea de vuelos de llegada y salida mediante 
+  un sistema interactivo de tarjetas. Cada tarjeta contiene información clave como tipo 
+  de vuelo, dirección y horario.
 </p>
 
 <p>
-  El jugador debe tomar decisiones estratégicas simples de entender pero difíciles de dominar,
-  gestionando recursos y eligiendo entre distintas opciones de progresión entre niveles.
+  El jugador debe arrastrarlas al sector correspondiente (llegadas o salidas) y activar 
+  las luces de pista adecuadas en el momento exacto para ejecutar correctamente cada 
+  operación.
 </p>
 
 <p>
-  Estas decisiones incluyen mejoras de habilidades y el uso de una tienda dinámica,
-  permitiendo adaptar el estilo de juego en cada partida según las elecciones realizadas.
+  A medida que avanza la partida, la cantidad de vuelos aumenta, obligando al 
+  jugador a optimizar su atención, priorización y tiempos de reacción.
+</p>
+
+<p>
+  El flujo de juego combina organización visual, timing preciso y toma de 
+  decisiones en tiempo real.
 </p>
   </div>
 
@@ -136,33 +147,39 @@
 
  <h3>
   <img src="icons/progreso.png" class="icon">
-  Color como progresión
+  Sistema Visual Basado en Tarjetas
 </h3>
   <p>
-    El color no solo cumple un rol estético, sino también mecánico y narrativo.
-    Representa el progreso del jugador y permite identificar rápidamente habilidades
-    tanto propias como de los enemigos.
+    Basado a cómo funciona en la vida real, las tarjetas funcionan como núcleo de 
+    interacción, permitiendo representar la información de forma clara, manipulable 
+    e intuitiva. Esto reduce la complejidad cognitiva y facilita la toma de decisiones 
+    rápidas.
   </p>
 </div>
 
 <div class="design-block">
   <h3> 
     <img src="icons/combate.png" class="icon">
-    Combate Táctico Accesible 
+    Cierre de Sesión y Feedback de Resultados 
   </h3>
   <p>
-    Se diseñó un sistema de decisiones simples de entender pero con profundidad estratégica,
-    permitiendo que el jugador aprenda rápido pero mejore con la experiencia.
+    El simulador puede finalizarse mediante una acción directa del jugador (tecla Q), 
+    lo que permite controlar el flujo de la experiencia. Al hacerlo, se accede a una 
+    pantalla de resultados donde se visualizan los vuelos exitosos y retrasados junto 
+    con sus características, reforzando el análisis del desempeño y el aprendizaje a 
+    partir del error.
   </p>
 </div>
 
 <div class="design-block">
   <h3>
     <img src="icons/recursos.png" class="icon"> 
-    Gestión de Recursos</h3>
+    Persistencia de Datos e Integración con Firebase</h3>
   <p>
-    La energía limita la cantidad de acciones por turno, obligando al jugador a priorizar
-    y planificar cada movimiento.
+    El sistema se vincula con Firebase para almacenar la información de cada sesión. 
+    Esto permite consultar historiales de partidas y filtrar los resultados según 
+    distintas variables, extendiendo la experiencia más allá de la sesión individual 
+    y facilitando el análisis de datos.
   </p>
 </div>
 
@@ -177,10 +194,10 @@
     Aprendizajes
   </h2>
 <ul>
-  <li>Diseño de sistemas de combate por turnos</li>
-  <li>Implementación de mecánicas basadas en recursos</li>
-  <li>Relación entre feedback visual y gameplay</li>
-  <li>Trabajo en equipo con roles distribuidos</li>
+  <li>Diseño de sistemas en tiempo real orientados a múltiples eventos simultáneos</li>
+  <li>Implementación de mecánicas de feedback visual</li>
+  <li>Diseño de sistemas de feedback post-sesión para análisis de desempeño del jugador</li>
+  <li>Integración de sistemas de persistencia de datos utilizando Firebase</li>
 </ul>
   </div>
 
